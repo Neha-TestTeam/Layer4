@@ -1,0 +1,12 @@
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\bin\Debug\Siemens.EP.Simaris.Select.Test.rxtmg
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\bin\Debug\Siemens.EP.Simaris.Select.Test.rxtst
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\bin\Debug\Siemens.EP.Simaris.Select.Test.exe.config
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\bin\Debug\Siemens.EP.Simaris.Select.Test.xml
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\bin\Debug\Siemens.EP.Simaris.Select.Test.exe
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\bin\Debug\Siemens.EP.Simaris.Select.Test.pdb
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\bin\Debug\Ranorex.Core.Resolver.dll
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\obj\x86\Debug\Siemens.EP.Simaris.Select.Test.csproj.AssemblyReference.cache
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\obj\x86\Debug\Siemens.EP.Simaris.Select.Test.csproj.CoreCompileInputs.cache
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\obj\x86\Debug\Siemens.EP.Simaris.Select.Test.csproj.CopyComplete
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\obj\x86\Debug\Siemens.EP.Simaris.Select.Test.exe
+D:\Simaris SELECT\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\Siemens.EP.Simaris.Select.Test\obj\x86\Debug\Siemens.EP.Simaris.Select.Test.pdb

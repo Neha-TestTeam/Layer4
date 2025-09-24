@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="31.33s"
+		durationms="31326"
+		type="root"
+		rid="b93d04769054760"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/11/2025 8:46:11 PM"
+		timestampiso="2025-09-11T15:16:11"
+		endtime="9/11/2025 8:46:42 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="FloorPlan">
+		<detail>
+			FloorPlan
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.507"
+			timeRelativeToTestModuleStartTime="00:03.507"
+			timeWallClock="20:46:14"
+			time="00:03.507"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_light, _str, _Room_Name2, _Room_Name1, _Default_Room, _Room_Name, _socket
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.042"
+			timeRelativeToTestModuleStartTime="00:09.042"
+			timeWallClock="20:46:20"
+			time="00:09.042"
+			level="Success"
+			category="User">
+			<message>
+				User is at Ground Floor configuration page
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.150"
+			timeRelativeToTestModuleStartTime="00:09.150"
+			timeWallClock="20:46:20"
+			time="00:09.150"
+			level="Success"
+			category="User">
+			<message>
+				7
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.151"
+			timeRelativeToTestModuleStartTime="00:09.151"
+			timeWallClock="20:46:20"
+			time="00:09.151"
+			level="Failure"
+			category="User">
+			<message>
+				Number of Default Room Does not match with House Type
+			</message>
+			<metainfo
+				loglvl="Failure">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:31.329"
+			timeRelativeToTestModuleStartTime="00:31.329"
+			timeWallClock="20:46:42"
+			time="00:31.329"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

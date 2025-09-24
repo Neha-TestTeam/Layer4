@@ -1,0 +1,440 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ModuleLibrary</name>
+    </assembly>
+    <members>
+        <member name="T:ModuleLibrary.Module_Library.UI.CreateProject">
+             <summary>
+            The CreateProject recording.
+             </summary>
+        </member>
+        <member name="F:ModuleLibrary.Module_Library.UI.CreateProject.repo">
+            <summary>
+            Holds an instance of the global::ModuleLibrary.ModuleLibraryRepository repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.CreateProject.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.CreateProject.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.CreateProject._house_Type">
+            <summary>
+            Gets or sets the value of variable _house_Type.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.CreateProject._house_Quality">
+            <summary>
+            Gets or sets the value of variable _house_Quality.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.CreateProject._house_Area">
+            <summary>
+            Gets or sets the value of variable _house_Area.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.CreateProject._no_of_Floors">
+            <summary>
+            Gets or sets the value of variable _no_of_Floors.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.CreateProject._project_Name">
+            <summary>
+            Gets or sets the value of variable _project_Name.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.CreateProject.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:ModuleLibrary.Module_Library.UI.CreateProject.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.CreateProject.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.CreateProject.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.Module_Library.UI.Document">
+             <summary>
+            The Document recording.
+             </summary>
+        </member>
+        <member name="F:ModuleLibrary.Module_Library.UI.Document.repo">
+            <summary>
+            Holds an instance of the global::ModuleLibrary.ModuleLibraryRepository repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.Document.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.Document.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.Document.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:ModuleLibrary.Module_Library.UI.Document.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.Document.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.Document.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.Module_Library.UI.ElectricalPlan">
+             <summary>
+            The ElectricalPlan recording.
+             </summary>
+        </member>
+        <member name="F:ModuleLibrary.Module_Library.UI.ElectricalPlan.repo">
+            <summary>
+            Holds an instance of the global::ModuleLibrary.ModuleLibraryRepository repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.ElectricalPlan.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.ElectricalPlan.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.ElectricalPlan._expectedLight">
+            <summary>
+            Gets or sets the value of variable _expectedLight.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.ElectricalPlan._expectedParentCircuit">
+            <summary>
+            Gets or sets the value of variable _expectedParentCircuit.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.ElectricalPlan._expectedChildCircuit">
+            <summary>
+            Gets or sets the value of variable _expectedChildCircuit.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.ElectricalPlan.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:ModuleLibrary.Module_Library.UI.ElectricalPlan.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.ElectricalPlan.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.ElectricalPlan.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.Module_Library.UI.FloorPlan">
+             <summary>
+            The FloorPlan recording.
+             </summary>
+        </member>
+        <member name="F:ModuleLibrary.Module_Library.UI.FloorPlan.repo">
+            <summary>
+            Holds an instance of the global::ModuleLibrary.ModuleLibraryRepository repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.FloorPlan.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.FloorPlan.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.FloorPlan._light">
+            <summary>
+            Gets or sets the value of variable _light.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.FloorPlan._str">
+            <summary>
+            Gets or sets the value of variable _str.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.FloorPlan._Room_Name2">
+            <summary>
+            Gets or sets the value of variable _Room_Name2.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.FloorPlan._Room_Name1">
+            <summary>
+            Gets or sets the value of variable _Room_Name1.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.FloorPlan._Default_Room">
+            <summary>
+            Gets or sets the value of variable _Default_Room.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.FloorPlan._Room_Name">
+            <summary>
+            Gets or sets the value of variable _Room_Name.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.FloorPlan._socket">
+            <summary>
+            Gets or sets the value of variable _socket.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.FloorPlan.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:ModuleLibrary.Module_Library.UI.FloorPlan.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.FloorPlan.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.FloorPlan.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.Module_Library.UI.HouseFunction">
+             <summary>
+            The HouseFunction recording.
+             </summary>
+        </member>
+        <member name="F:ModuleLibrary.Module_Library.UI.HouseFunction.repo">
+            <summary>
+            Holds an instance of the global::ModuleLibrary.ModuleLibraryRepository repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.HouseFunction.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.HouseFunction.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.HouseFunction.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:ModuleLibrary.Module_Library.UI.HouseFunction.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.HouseFunction.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.HouseFunction.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.Module_Library.UI.LaunchAPP">
+             <summary>
+            The LaunchAPP recording.
+             </summary>
+        </member>
+        <member name="F:ModuleLibrary.Module_Library.UI.LaunchAPP.repo">
+            <summary>
+            Holds an instance of the global::ModuleLibrary.ModuleLibraryRepository repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.LaunchAPP.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.LaunchAPP.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.LaunchAPP.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:ModuleLibrary.Module_Library.UI.LaunchAPP.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.LaunchAPP.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.LaunchAPP.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.Module_Library.UI.MechanicalPlan">
+             <summary>
+            The MechanicalPlan recording.
+             </summary>
+        </member>
+        <member name="F:ModuleLibrary.Module_Library.UI.MechanicalPlan.repo">
+            <summary>
+            Holds an instance of the global::ModuleLibrary.ModuleLibraryRepository repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.MechanicalPlan.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.MechanicalPlan.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.MechanicalPlan._GroundAlpha">
+            <summary>
+            Gets or sets the value of variable _GroundAlpha.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.MechanicalPlan._AlphaHeadingText">
+            <summary>
+            Gets or sets the value of variable _AlphaHeadingText.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.MechanicalPlan.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:ModuleLibrary.Module_Library.UI.MechanicalPlan.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.MechanicalPlan.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.MechanicalPlan.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.Module_Library.UI.Offer">
+             <summary>
+            The Offer recording.
+             </summary>
+        </member>
+        <member name="F:ModuleLibrary.Module_Library.UI.Offer.repo">
+            <summary>
+            Holds an instance of the global::ModuleLibrary.ModuleLibraryRepository repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.Offer.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.Offer.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.Offer._HeaderValue">
+            <summary>
+            Gets or sets the value of variable _HeaderValue.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.Module_Library.UI.Offer._HFModule_Offer">
+            <summary>
+            Gets or sets the value of variable _HFModule_Offer.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.Offer.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:ModuleLibrary.Module_Library.UI.Offer.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.Offer.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:ModuleLibrary.Module_Library.UI.Offer.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.ModuleLibraryRepository">
+            <summary>
+            The class representing the ModuleLibraryRepository element repository.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.ModuleLibraryRepository.Instance">
+            <summary>
+            Gets the singleton class instance representing the ModuleLibraryRepository element repository.
+            </summary>
+        </member>
+        <member name="M:ModuleLibrary.ModuleLibraryRepository.#ctor">
+            <summary>
+            Repository class constructor.
+            </summary>
+        </member>
+        <member name="P:ModuleLibrary.ModuleLibraryRepository.SelfInfo">
+            <summary>
+            The Self item info.
+            </summary>
+        </member>
+        <member name="T:ModuleLibrary.ModuleLibraryRepositoryFolders">
+            <summary>
+            Inner folder classes.
+            </summary>
+        </member>
+    </members>
+</doc>

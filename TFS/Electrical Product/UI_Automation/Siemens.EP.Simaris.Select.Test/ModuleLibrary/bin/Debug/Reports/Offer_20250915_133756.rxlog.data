@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="11.11s"
+		durationms="11106"
+		type="root"
+		rid="16a78504d792b0b0"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/15/2025 1:38:00 PM"
+		timestampiso="2025-09-15T08:08:00"
+		endtime="9/15/2025 1:38:11 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="Offer">
+		<detail>
+			Offer
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.241"
+			timeRelativeToTestModuleStartTime="00:03.241"
+			timeWallClock="13:38:03"
+			time="00:03.241"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_HeaderValue, _HFModule_Offer
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:07.892"
+			timeRelativeToTestModuleStartTime="00:07.892"
+			timeWallClock="13:38:08"
+			time="00:07.892"
+			level="Success"
+			category="User">
+			<message>
+				Offer break up
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:07.892"
+			timeRelativeToTestModuleStartTime="00:07.892"
+			timeWallClock="13:38:08"
+			time="00:07.892"
+			level="Failure"
+			category="User">
+			<message>
+				Header is not verified
+			</message>
+			<metainfo
+				loglvl="Failure">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.004"
+			timeRelativeToTestModuleStartTime="00:11.004"
+			timeWallClock="13:38:11"
+			time="00:11.004"
+			level="Success"
+			category="User"
+			errimg="images_Offer_20_78e7806a\Offer_20_78e7806a_580ab2e5_trace.jpg"
+			errthumb="images_Offer_20_78e7806a\Offer_20_78e7806a_580ab2e5_trace_thumb.jpg">
+			<message>
+				
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.005"
+			timeRelativeToTestModuleStartTime="00:11.005"
+			timeWallClock="13:38:11"
+			time="00:11.005"
+			level="Failure"
+			category="User"
+			errimg="images_Offer_20_78e7806a\Offer_20_78e7806a_580ab2e5_trace.jpg"
+			errthumb="images_Offer_20_78e7806a\Offer_20_78e7806a_580ab2e5_trace_thumb.jpg">
+			<message>
+				Device is not available
+			</message>
+			<metainfo
+				loglvl="Failure">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.005"
+			timeRelativeToTestModuleStartTime="00:11.005"
+			timeWallClock="13:38:11"
+			time="00:11.005"
+			level="Error"
+			category="Module"
+			errimg="images_Offer_20_78e7806a\Offer_20_78e7806a_580ab2e5_trace.jpg"
+			errthumb="images_Offer_20_78e7806a\Offer_20_78e7806a_580ab2e5_trace_thumb.jpg">
+			<message>
+				The module has failed because one or more actions have failed.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

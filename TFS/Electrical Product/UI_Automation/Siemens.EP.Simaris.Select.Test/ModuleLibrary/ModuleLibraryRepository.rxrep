@@ -1,0 +1,20 @@
+﻿<repository
+id="b9b39d9f-197b-44bc-8353-d202c52feee0"
+name="ModuleLibraryRepository">
+	<codegen
+	classname="ModuleLibraryRepository"
+	namespace="ModuleLibrary">
+	</codegen>
+	<rootfolder
+	capname="host"
+	id="59014aa2-5e23-424f-95ce-2ae9c7169e7a"
+	isrooted="True"
+	name="Root"
+	searchtimeout="0ms"
+	usecache="False">
+		<basepath>
+		</basepath>
+	</rootfolder>
+	<variables>
+	</variables>
+</repository>

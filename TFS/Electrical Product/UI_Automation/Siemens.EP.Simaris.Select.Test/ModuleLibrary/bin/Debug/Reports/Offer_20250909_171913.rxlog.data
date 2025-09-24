@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="9.6s"
+		durationms="9603"
+		type="root"
+		rid="426c25fdd2844f0"
+		totalerrorcount="0"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/9/2025 5:19:17 PM"
+		timestampiso="2025-09-09T11:49:17"
+		endtime="9/9/2025 5:19:26 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="Offer">
+		<detail>
+			Offer
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.038"
+			timeRelativeToTestModuleStartTime="00:03.038"
+			timeWallClock="17:19:20"
+			time="00:03.038"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_HeaderValue, _HFModule_Offer
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.265"
+			timeRelativeToTestModuleStartTime="00:08.265"
+			timeWallClock="17:19:25"
+			time="00:08.265"
+			level="Success"
+			category="User">
+			<message>
+				Offer break up
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.267"
+			timeRelativeToTestModuleStartTime="00:08.267"
+			timeWallClock="17:19:25"
+			time="00:08.267"
+			level="Success"
+			category="User">
+			<message>
+				Header is verified
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.615"
+			timeRelativeToTestModuleStartTime="00:09.615"
+			timeWallClock="17:19:26"
+			time="00:09.615"
+			level="Success"
+			category="User">
+			<message>
+				
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.615"
+			timeRelativeToTestModuleStartTime="00:09.615"
+			timeWallClock="17:19:26"
+			time="00:09.615"
+			level="Success"
+			category="User">
+			<message>
+				House Function Device is available
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+	</activity>
+</report>

@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="8.48s"
+		durationms="8481"
+		type="root"
+		rid="971ef716b6dc364"
+		totalerrorcount="0"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/12/2025 12:17:45 AM"
+		timestampiso="2025-09-11T18:47:45"
+		endtime="9/12/2025 12:17:54 AM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="Offer">
+		<detail>
+			Offer
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.032"
+			timeRelativeToTestModuleStartTime="00:03.032"
+			timeWallClock="00:17:48"
+			time="00:03.032"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_HeaderValue, _HFModule_Offer
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.653"
+			timeRelativeToTestModuleStartTime="00:06.653"
+			timeWallClock="00:17:52"
+			time="00:06.653"
+			level="Success"
+			category="User">
+			<message>
+				Offer break up
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.653"
+			timeRelativeToTestModuleStartTime="00:06.653"
+			timeWallClock="00:17:52"
+			time="00:06.653"
+			level="Success"
+			category="User">
+			<message>
+				Header is verified
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.482"
+			timeRelativeToTestModuleStartTime="00:08.482"
+			timeWallClock="00:17:54"
+			time="00:08.482"
+			level="Success"
+			category="User">
+			<message>
+				
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.482"
+			timeRelativeToTestModuleStartTime="00:08.482"
+			timeWallClock="00:17:54"
+			time="00:08.482"
+			level="Success"
+			category="User">
+			<message>
+				&#32;Device is available
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+	</activity>
+</report>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<modulegroupdoc>
+  <testsuiteentryhierarchy>
+    <flatlistofchildren>
+      <modulegroups
+      name="ModuleLibrary"
+      id="85e2c0ea-945b-4617-9abc-2b15113f732b"/>
+    </flatlistofchildren>
+    <childhierarchy>
+      <modulegroups
+      name="ModuleLibrary"
+      id="85e2c0ea-945b-4617-9abc-2b15113f732b"/>
+    </childhierarchy>
+  </testsuiteentryhierarchy>
+</modulegroupdoc>

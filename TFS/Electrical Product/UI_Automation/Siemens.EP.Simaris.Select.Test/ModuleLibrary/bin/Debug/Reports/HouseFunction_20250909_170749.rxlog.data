@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="16.31s"
+		durationms="16313"
+		type="root"
+		rid="5906572eedf1290"
+		totalerrorcount="0"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/9/2025 5:07:57 PM"
+		timestampiso="2025-09-09T11:37:57"
+		endtime="9/9/2025 5:08:13 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="HouseFunction">
+		<detail>
+			HouseFunction
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.133"
+			timeRelativeToTestModuleStartTime="00:09.133"
+			timeWallClock="17:08:06"
+			time="00:09.133"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;House_Function_Tab&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.144"
+			timeRelativeToTestModuleStartTime="00:11.144"
+			timeWallClock="17:08:08"
+			time="00:11.144"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;Menu_Popup&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:13.810"
+			timeRelativeToTestModuleStartTime="00:13.810"
+			timeWallClock="17:08:11"
+			time="00:13.810"
+			level="Success"
+			category="User">
+			<message>
+				The house function is duplicated
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:14.960"
+			timeRelativeToTestModuleStartTime="00:14.960"
+			timeWallClock="17:08:12"
+			time="00:14.960"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;Menu_Popup&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:16.314"
+			timeRelativeToTestModuleStartTime="00:16.314"
+			timeWallClock="17:08:13"
+			time="00:16.314"
+			level="Success"
+			category="User">
+			<message>
+				The Housefunction is deleted
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+	</activity>
+</report>

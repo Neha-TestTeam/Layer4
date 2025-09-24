@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="1.1m"
+		durationms="64671"
+		type="root"
+		rid="15b39d5814ee2d80"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/15/2025 2:53:34 PM"
+		timestampiso="2025-09-15T09:23:34"
+		endtime="9/15/2025 2:54:39 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="MechanicalPlan">
+		<detail>
+			MechanicalPlan
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:04.112"
+			timeRelativeToTestModuleStartTime="00:04.112"
+			timeWallClock="14:53:38"
+			time="00:04.112"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_GroundAlpha, _AlphaHeadingText
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:04.274"
+			timeRelativeToTestModuleStartTime="01:04.274"
+			timeWallClock="14:54:38"
+			time="01:04.274"
+			level="Success"
+			category="User">
+			<message>
+				New Ground Floor_ALPHA_DB02
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:04.275"
+			timeRelativeToTestModuleStartTime="01:04.275"
+			timeWallClock="14:54:38"
+			time="01:04.275"
+			level="Failure"
+			category="User">
+			<message>
+				Alpha Board DB is not Ground floor
+			</message>
+			<metainfo
+				loglvl="Failure">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:04.525"
+			timeRelativeToTestModuleStartTime="01:04.525"
+			timeWallClock="14:54:39"
+			time="01:04.525"
+			level="Success"
+			category="User"
+			errimg="images_Mechanic_fcc27f85\Mechanic_fcc27f85_bf07ae49_trace.jpg"
+			errthumb="images_Mechanic_fcc27f85\Mechanic_fcc27f85_bf07ae49_trace_thumb.jpg">
+			<message>
+				ALPHA 160 DIN flush-mounted board SK2, h=1100 w=550 d=120
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:04.525"
+			timeRelativeToTestModuleStartTime="01:04.525"
+			timeWallClock="14:54:39"
+			time="01:04.525"
+			level="Success"
+			category="User"
+			errimg="images_Mechanic_fcc27f85\Mechanic_fcc27f85_bf07ae49_trace.jpg"
+			errthumb="images_Mechanic_fcc27f85\Mechanic_fcc27f85_bf07ae49_trace_thumb.jpg">
+			<message>
+				Header matches
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:04.526"
+			timeRelativeToTestModuleStartTime="01:04.526"
+			timeWallClock="14:54:39"
+			time="01:04.526"
+			level="Error"
+			category="Module"
+			errimg="images_Mechanic_fcc27f85\Mechanic_fcc27f85_bf07ae49_trace.jpg"
+			errthumb="images_Mechanic_fcc27f85\Mechanic_fcc27f85_bf07ae49_trace_thumb.jpg">
+			<message>
+				The module has failed because one or more actions have failed.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

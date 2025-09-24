@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="1.1m"
+		durationms="63506"
+		type="root"
+		rid="152f5f1717857290"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/11/2025 9:47:54 PM"
+		timestampiso="2025-09-11T16:17:54"
+		endtime="9/11/2025 9:48:58 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="FloorPlan">
+		<detail>
+			FloorPlan
+		</detail>
+		<errormessage>
+			Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.ClickOnGroundFloor'. Please check that your whitelist allows Ranorex to access the process.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.238"
+			timeRelativeToTestModuleStartTime="00:03.238"
+			timeWallClock="21:47:58"
+			time="00:03.238"
+			level="Warn"
+			category="Data"
+			errimg="images_FloorPla_3f787bce\FloorPla_3f787bce_093ed9b4_trace.jpg"
+			errthumb="images_FloorPla_3f787bce\FloorPla_3f787bce_093ed9b4_trace_thumb.jpg">
+			<message>
+				The following module variables are not bound to a data column:<br/>_light, _str, _Room_Name2, _Room_Name1, _Default_Room, _Room_Name, _socket
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:03.411"
+			timeRelativeToTestModuleStartTime="01:03.411"
+			timeWallClock="21:48:58"
+			time="01:03.411"
+			level="Info"
+			category="User"
+			errimg="images_FloorPla_3f787bce\FloorPla_3f787bce_d194dd68_trace.jpg"
+			errthumb="images_FloorPla_3f787bce\FloorPla_3f787bce_d194dd68_trace_thumb.jpg">
+			<message>
+				Item 'ClickOnGroundFloor' was found using Robust path.
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:03.445"
+			timeRelativeToTestModuleStartTime="01:03.445"
+			timeWallClock="21:48:58"
+			time="01:03.445"
+			level="Error"
+			category="Module"
+			errimg="images_FloorPla_3f787bce\FloorPla_3f787bce_d194dd68_trace.jpg"
+			errthumb="images_FloorPla_3f787bce\FloorPla_3f787bce_d194dd68_trace_thumb.jpg">
+			<message>
+				Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.ClickOnGroundFloor'. Please check that your whitelist allows Ranorex to access the process.<br/>No element found for path '/dom[@domain='sstinteg.eu1.sws.siemens.com']//span[@innertext='Ground Floor']' at step 'element' after 603 attempts within 1m.
+			</message>
+			<metainfo
+				stacktrace="   at Ranorex.Core.Repository.RepoItemInfo.FindInternal[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)&#13;&#10;   at Ranorex.Core.Repository.RepoItemInfo.&lt;>c__DisplayClass81_0`1.&lt;Find>b__0()&#13;&#10;   at Ranorex.Core.Testing.Services.NoMaintenanceModeService.HandleElementNotFound[T](Func`1 action, RepoItemInfo entry)&#13;&#10;   at Ranorex.Core.Repository.RepoItemInfo.Find[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)&#13;&#10;   at Siemens.EP.Sirius.Common.Controls.RanorexSpanTag..ctor(RepoItemInfo labelItemInfo, Role role)&#13;&#10;   at Siemens.EP.Sirius.Simaris.Utilities.BaseControls.ClickSpanTagControl(RepoItemInfo spanTagInfo)&#13;&#10;   at Siemens.EP.Sirius.Simaris.User_code_Library.Projectitems.Base.FloorPlan.ClickOnGroundMethod()&#13;&#10;   at ModuleLibrary.Module_Library.UI.FloorPlan.Ranorex.Core.Testing.ITestModule.Run() in C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\FloorPlan.cs:line 173&#13;&#10;   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\FloorPlan.cs"
+				codeline="173"
+				type="repoitem"
+				path="/dom[@domain='sstinteg.eu1.sws.siemens.com']//span[@innertext='Ground Floor']"
+				itempath=".//span[@innertext='Ground Floor']"
+				fullname="Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.ClickOnGroundFloor"
+				id="de416494484d490c9e5884468734bad8"
+				timeout="60000"
+				failedStep="element"
+				bestPathPrefix=""
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

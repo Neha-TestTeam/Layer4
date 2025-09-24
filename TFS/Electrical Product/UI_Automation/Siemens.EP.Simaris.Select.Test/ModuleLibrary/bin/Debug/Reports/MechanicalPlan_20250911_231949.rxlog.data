@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="3.3m"
+		durationms="200688"
+		type="root"
+		rid="edc81f213362b21"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="1"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/11/2025 11:19:52 PM"
+		timestampiso="2025-09-11T17:49:52"
+		endtime="9/11/2025 11:23:13 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="MechanicalPlan">
+		<detail>
+			MechanicalPlan
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.196"
+			timeRelativeToTestModuleStartTime="00:03.196"
+			timeWallClock="23:19:56"
+			time="00:03.196"
+			level="Warn"
+			category="Data"
+			errimg="images_Mechanic_ddb3cd22\Mechanic_ddb3cd22_307a7d98_trace.jpg"
+			errthumb="images_Mechanic_ddb3cd22\Mechanic_ddb3cd22_307a7d98_trace_thumb.jpg">
+			<message>
+				The following module variables are not bound to a data column:<br/>_GroundAlpha, _AlphaHeadingText
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="03:20.690"
+			timeRelativeToTestModuleStartTime="03:20.690"
+			timeWallClock="23:23:13"
+			time="03:20.690"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="03:20.744"
+			timeRelativeToTestModuleStartTime="03:20.744"
+			timeWallClock="23:23:13"
+			time="03:20.744"
+			level="Info"
+			category="User"
+			errimg="images_Mechanic_ddb3cd22\Mechanic_ddb3cd22_d6bcaecd_trace.jpg"
+			errthumb="images_Mechanic_ddb3cd22\Mechanic_ddb3cd22_d6bcaecd_trace_thumb.jpg">
+			<message>
+				Backtrace:    at System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)<br/>   at System.Threading.Thread.Sleep(Int32 millisecondsTimeout)<br/>   at Ranorex.Libs.Threading.ThreadOps.TracedSleep(Int32 millisecondsTimeout)<br/>   at Ranorex.Core.Element.TryFindInternal(RxPath path, RxPath robustPath, Duration timeout, Boolean findSingle, IList`1&amp; foundElements, CacheSession&amp; usedCacheSession, Duration&amp; elementSearchTime, Int32&amp; iterations, Boolean&amp; foundWithRobustPath, Boolean useRobustPath)<br/>   at Ranorex.Core.Repository.RepoItemInfo.FindInternal[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)<br/>   at Ranorex.Core.Repository.RepoItemInfo.&lt;&gt;c__DisplayClass81_0`1.&lt;Find&gt;b__0()<br/>   at Ranorex.Core.Testing.Services.NoMaintenanceModeService.HandleElementNotFound[T](Func`1 action, RepoItemInfo entry)<br/>   at Ranorex.Core.Repository.RepoItemInfo.Find[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)<br/>   at Ranorex.Core.Repository.RepoItemInfo.WaitForExists(Duration waitTimeout)
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+	</activity>
+</report>

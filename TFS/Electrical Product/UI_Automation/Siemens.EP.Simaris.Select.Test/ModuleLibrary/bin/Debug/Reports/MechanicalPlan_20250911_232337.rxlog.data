@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="5.1m"
+		durationms="306036"
+		type="root"
+		rid="3481e4df566db140"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/11/2025 11:23:40 PM"
+		timestampiso="2025-09-11T17:53:40"
+		endtime="9/11/2025 11:28:46 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="MechanicalPlan">
+		<detail>
+			MechanicalPlan
+		</detail>
+		<errormessage>
+			Failed to wait for item to exist.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.100"
+			timeRelativeToTestModuleStartTime="00:03.100"
+			timeWallClock="23:23:43"
+			time="00:03.100"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_GroundAlpha, _AlphaHeadingText
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="05:05.603"
+			timeRelativeToTestModuleStartTime="05:05.603"
+			timeWallClock="23:28:46"
+			time="05:05.603"
+			level="Info"
+			category="User"
+			errimg="images_Mechanic_f24341c4\Mechanic_f24341c4_276463e8_trace.jpg"
+			errthumb="images_Mechanic_f24341c4\Mechanic_f24341c4_276463e8_trace_thumb.jpg">
+			<message>
+				Item 'GroundFloorAlpha' was found using Robust path.
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="05:05.950"
+			timeRelativeToTestModuleStartTime="05:05.950"
+			timeWallClock="23:28:46"
+			time="05:05.950"
+			level="Info"
+			category="User"
+			errimg="images_Mechanic_f24341c4\Mechanic_f24341c4_f092d0fb_trace.jpg"
+			errthumb="images_Mechanic_f24341c4\Mechanic_f24341c4_f092d0fb_trace_thumb.jpg">
+			<message>
+				Backtrace:    at Ranorex.Core.Repository.RepoItemInfo.FindInternal[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)<br/>   at Ranorex.Core.Repository.RepoItemInfo.&lt;&gt;c__DisplayClass81_0`1.&lt;Find&gt;b__0()<br/>   at Ranorex.Core.Testing.Services.NoMaintenanceModeService.HandleElementNotFound[T](Func`1 action, RepoItemInfo entry)<br/>   at Ranorex.Core.Repository.RepoItemInfo.Find[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)<br/>   at Ranorex.Core.Repository.RepoItemInfo.WaitForExists(Duration waitTimeout)
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="05:05.953"
+			timeRelativeToTestModuleStartTime="05:05.953"
+			timeWallClock="23:28:46"
+			time="05:05.953"
+			level="Error"
+			category="Module"
+			errimg="images_Mechanic_f24341c4\Mechanic_f24341c4_f092d0fb_trace.jpg"
+			errthumb="images_Mechanic_f24341c4\Mechanic_f24341c4_f092d0fb_trace_thumb.jpg">
+			<message>
+				Failed to wait for item to exist.<br/>Failed to find item 'Siemens_EP_Sirius_SimarisRepository.Mechanical_Plan.GroundFloorAlpha'. Please check that your whitelist allows Ranorex to access the process.<br/>No element found for path '/dom[@domain='sstinteg.eu1.sws.siemens.com']//span[@innertext='Ground Floor_ALPHA_DB02']' at step 'element' after 3076 attempts within 5m.
+			</message>
+			<metainfo
+				stacktrace="   at Ranorex.Core.Repository.RepoItemInfo.WaitForExists(Duration waitTimeout)
+   at Siemens.EP.Sirius.Simaris.User_Code_Library.Projectitems.Base.MechanicalPlan.NavigateToMechanicalPlan()
+   at ModuleLibrary.Module_Library.UI.MechanicalPlan.Ranorex.Core.Testing.ITestModule.Run() in C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\MechanicalPlan.cs:line 108
+   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\MechanicalPlan.cs"
+				codeline="108"
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

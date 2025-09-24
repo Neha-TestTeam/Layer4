@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<modulegroupdoc>
+  <testsuiteentryhierarchy>
+    <flatlistofchildren>
+      <modulegroups
+      name="Siemens.EP.Simaris.Select.Test"
+      id="6f50262a-38d5-4ef5-90b5-271b5d49f213"/>
+    </flatlistofchildren>
+    <childhierarchy>
+      <modulegroups
+      name="Siemens.EP.Simaris.Select.Test"
+      id="6f50262a-38d5-4ef5-90b5-271b5d49f213"/>
+    </childhierarchy>
+  </testsuiteentryhierarchy>
+</modulegroupdoc>

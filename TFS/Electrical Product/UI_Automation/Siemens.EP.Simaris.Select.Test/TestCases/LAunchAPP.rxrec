@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="dd0967bf-2c53-44f5-a926-29ad0241503e"
+mode="Global">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="LAunchAPP"
+	namespace="TestCases">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+	</recorditems>
+	<repository
+	id="97fa71ec-ac76-41c8-9b2e-2f20ef75472c"
+	name="TestCasesRepository"
+	relativepath="TestCasesRepository.rxrep">
+		<codegen
+		classname="TestCasesRepository"
+		namespace="TestCases">
+		</codegen>
+		<rootfolder
+		id="54ddbc38-5eab-41d7-9fc6-78cb5a1b4a2d"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		LAunchAPP.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

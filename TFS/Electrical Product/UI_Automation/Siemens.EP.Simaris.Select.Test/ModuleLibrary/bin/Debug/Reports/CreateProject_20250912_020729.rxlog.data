@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="1.2m"
+		durationms="70836"
+		type="root"
+		rid="b114b20c9323f"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/12/2025 2:07:32 AM"
+		timestampiso="2025-09-11T20:37:32"
+		endtime="9/12/2025 2:08:43 AM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="CreateProject">
+		<detail>
+			CreateProject
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.380"
+			timeRelativeToTestModuleStartTime="00:03.380"
+			timeWallClock="02:07:36"
+			time="00:03.380"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_house_Type, _house_Quality, _house_Area, _no_of_Floors, _project_Name
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.410"
+			timeRelativeToTestModuleStartTime="00:03.410"
+			timeWallClock="02:07:36"
+			time="00:03.410"
+			level="Info"
+			category="Website">
+			<message>
+				Opening web site 'https://sstinteg.eu1.sws.siemens.com/sstwebapp-sstinteg/#/' in maximized mode.
+			</message>
+			<metainfo
+				itemindex="0"
+				codefile="C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\CreateProject.cs"
+				codeline="147"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:25.926"
+			timeRelativeToTestModuleStartTime="00:25.926"
+			timeWallClock="02:07:58"
+			time="00:25.926"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;Create_Project&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:25.927"
+			timeRelativeToTestModuleStartTime="00:25.927"
+			timeWallClock="02:07:58"
+			time="00:25.927"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;enter_Projectname&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:25.928"
+			timeRelativeToTestModuleStartTime="00:25.928"
+			timeWallClock="02:07:58"
+			time="00:25.928"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;type_of_House&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:25.928"
+			timeRelativeToTestModuleStartTime="00:25.928"
+			timeWallClock="02:07:58"
+			time="00:25.928"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;quality_of_House&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:25.928"
+			timeRelativeToTestModuleStartTime="00:25.928"
+			timeWallClock="02:07:58"
+			time="00:25.928"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;area_of_House&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:25.929"
+			timeRelativeToTestModuleStartTime="00:25.929"
+			timeWallClock="02:07:58"
+			time="00:25.929"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;no_of_Floors&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:27.142"
+			timeRelativeToTestModuleStartTime="00:27.142"
+			timeWallClock="02:08:00"
+			time="00:27.142"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;Save_Button&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:10.839"
+			timeRelativeToTestModuleStartTime="01:10.839"
+			timeWallClock="02:08:43"
+			time="01:10.839"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

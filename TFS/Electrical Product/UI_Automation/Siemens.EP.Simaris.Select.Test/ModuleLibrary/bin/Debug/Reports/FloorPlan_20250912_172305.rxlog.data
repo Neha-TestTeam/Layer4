@@ -1,0 +1,224 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="1.3m"
+		durationms="76508"
+		type="root"
+		rid="2646e0e473f51d24"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/12/2025 5:23:09 PM"
+		timestampiso="2025-09-12T11:53:09"
+		endtime="9/12/2025 5:24:25 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="FloorPlan">
+		<detail>
+			FloorPlan
+		</detail>
+		<errormessage>
+			Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.Rename_Floor_Button'. Please check that your whitelist allows Ranorex to access the process.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.562"
+			timeRelativeToTestModuleStartTime="00:03.562"
+			timeWallClock="17:23:12"
+			time="00:03.562"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_light, _str, _Room_Name2, _Room_Name1, _Default_Room, _Room_Name, _socket
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:10.599"
+			timeRelativeToTestModuleStartTime="00:10.599"
+			timeWallClock="17:23:19"
+			time="00:10.599"
+			level="Success"
+			category="User">
+			<message>
+				User is at Ground Floor configuration page
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.766"
+			timeRelativeToTestModuleStartTime="00:11.766"
+			timeWallClock="17:23:21"
+			time="00:11.766"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;AddRoombtn&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:12.632"
+			timeRelativeToTestModuleStartTime="00:12.632"
+			timeWallClock="17:23:22"
+			time="00:12.632"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;AddMultipleRoom&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:13.431"
+			timeRelativeToTestModuleStartTime="00:13.431"
+			timeWallClock="17:23:22"
+			time="00:13.431"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;AddMultipleRoom&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:15.212"
+			timeRelativeToTestModuleStartTime="00:15.212"
+			timeWallClock="17:23:24"
+			time="00:15.212"
+			level="Success"
+			category="User"
+			errimg="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_2765e2f5_trace.jpg"
+			errthumb="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_2765e2f5_trace_thumb.jpg">
+			<message>
+				Button click &quot;AddRoomPopUpAddButton&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:15.212"
+			timeRelativeToTestModuleStartTime="00:15.212"
+			timeWallClock="17:23:24"
+			time="00:15.212"
+			level="Success"
+			category="User"
+			errimg="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_2765e2f5_trace.jpg"
+			errthumb="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_2765e2f5_trace_thumb.jpg">
+			<message>
+				Multiple Room has been added
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:15.212"
+			timeRelativeToTestModuleStartTime="00:15.212"
+			timeWallClock="17:23:24"
+			time="00:15.212"
+			level="Info"
+			category="User"
+			errimg="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_2765e2f5_trace.jpg"
+			errthumb="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_2765e2f5_trace_thumb.jpg">
+			<message>
+				Input value not given for &quot;VerifyNoOfLights&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:15.214"
+			timeRelativeToTestModuleStartTime="00:15.214"
+			timeWallClock="17:23:24"
+			time="00:15.214"
+			level="Info"
+			category="User"
+			errimg="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_2765e2f5_trace.jpg"
+			errthumb="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_2765e2f5_trace_thumb.jpg">
+			<message>
+				Input value not given for &quot;VerifyNoOfSocket&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:16.346"
+			timeRelativeToTestModuleStartTime="01:16.346"
+			timeWallClock="17:24:25"
+			time="01:16.346"
+			level="Info"
+			category="User"
+			errimg="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_4421afc4_trace.jpg"
+			errthumb="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_4421afc4_trace_thumb.jpg">
+			<message>
+				Item 'Rename_Floor_Button' was found using Robust path.
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:16.405"
+			timeRelativeToTestModuleStartTime="01:16.405"
+			timeWallClock="17:24:25"
+			time="01:16.405"
+			level="Error"
+			category="Module"
+			errimg="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_4421afc4_trace.jpg"
+			errthumb="images_FloorPla_1cb5a91c\FloorPla_1cb5a91c_4421afc4_trace_thumb.jpg">
+			<message>
+				Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.Rename_Floor_Button'. Please check that your whitelist allows Ranorex to access the process.<br/>No element found for path '/dom[@domain='sstinteg.eu1.sws.siemens.com']//ul[#'overlay_menu_list']/li[1]//span[@innertext='Rename floor']' at step 'element' after 627 attempts within 1m.
+			</message>
+			<metainfo
+				stacktrace="   at Ranorex.Core.Repository.RepoItemInfo.FindInternal[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)&#13;&#10;   at Ranorex.Core.Repository.RepoItemInfo.&lt;>c__DisplayClass81_0`1.&lt;Find>b__0()&#13;&#10;   at Ranorex.Core.Testing.Services.NoMaintenanceModeService.HandleElementNotFound[T](Func`1 action, RepoItemInfo entry)&#13;&#10;   at Ranorex.Core.Repository.RepoItemInfo.Find[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)&#13;&#10;   at Siemens.EP.Sirius.Common.Controls.RanorexSpanTag..ctor(RepoItemInfo labelItemInfo, Role role)&#13;&#10;   at Siemens.EP.Sirius.Simaris.Utilities.BaseControls.ClickSpanTagControl(RepoItemInfo spanTagInfo)&#13;&#10;   at Siemens.EP.Sirius.Simaris.User_code_Library.Projectitems.Base.FloorPlan.RenameFloor(String newName)&#13;&#10;   at ModuleLibrary.Module_Library.UI.FloorPlan.Ranorex.Core.Testing.ITestModule.Run() in C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\FloorPlan.cs:line 185&#13;&#10;   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\FloorPlan.cs"
+				codeline="185"
+				type="repoitem"
+				path="/dom[@domain='sstinteg.eu1.sws.siemens.com']//ul[#'overlay_menu_list']/li[1]//span[@innertext='Rename floor']"
+				itempath=".//ul[#'overlay_menu_list']/li[1]//span[@innertext='Rename floor']"
+				fullname="Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.Rename_Floor_Button"
+				id="4c784978340d46d69e88a0b07f88c519"
+				timeout="60000"
+				failedStep="element"
+				bestPathPrefix=""
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

@@ -1,0 +1,223 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectGuid>{246535BA-F6C3-47B1-AE46-7B1225B08551}</ProjectGuid>
+    <TargetFrameworkProfile />
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Siemens.EP.Simaris.Select.Test</RootNamespace>
+    <AssemblyName>Siemens.EP.Simaris.Select.Test</AssemblyName>
+    <NoWarn>1591</NoWarn>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <RANOREX_BIN_PATH Condition=" '$(RANOREX_BIN_PATH)' == '' ">$([MSBuild]::GetRegistryValueFromView('HKEY_LOCAL_MACHINE\SOFTWARE\Ranorex\Studio', 'InstallDir', null, RegistryView.Registry64, RegistryView.Registry32))\Bin</RANOREX_BIN_PATH>
+    <RanorexTargetsPath>$(RANOREX_BIN_PATH)\Ranorex.MSBuild.Targets</RanorexTargetsPath>
+    <projectdefaultrepository>611eae83-9d69-4303-b547-c12a992abd32</projectdefaultrepository>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <Optimize>False</Optimize>
+    <CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>False</DebugSymbols>
+    <DebugType>None</DebugType>
+    <Optimize>True</Optimize>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ranorex.Bootstrapper">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core.Resolver">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Cef">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.ChromeWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Delphi">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.FirefoxWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Flex">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Java">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Mobile">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Msaa">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Office">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Qt">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.RawText">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Sap">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Uia">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WebDriver">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Win32">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WinForms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WinForms.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Wpf">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Wpf.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.cs">
+      <id>6880371e-5796-4cda-afa5-d07e2d64b737</id>
+    </Compile>
+    <Compile Include="CloseBrowser.cs">
+      <BoundTo>a65508ea-8250-4a52-93fb-b246c386d095</BoundTo>
+      <DependentUpon>CloseBrowser.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>abb60166-42ec-481d-a1e3-530fbb8bd3f0</id>
+    </Compile>
+    <Compile Include="CloseBrowser.UserCode.cs">
+      <BoundTo>a65508ea-8250-4a52-93fb-b246c386d095</BoundTo>
+      <DependentUpon>CloseBrowser.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b56ff811-4a2d-47ae-ba86-87ba6ebea236</id>
+    </Compile>
+    <Compile Include="OpenBrowser.cs">
+      <BoundTo>5ec037d1-f57a-4fcc-ba1f-376986ccd166</BoundTo>
+      <DependentUpon>OpenBrowser.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>04f09365-cdaf-4927-8f58-0e51514d7a5f</id>
+    </Compile>
+    <Compile Include="OpenBrowser.UserCode.cs">
+      <BoundTo>5ec037d1-f57a-4fcc-ba1f-376986ccd166</BoundTo>
+      <DependentUpon>OpenBrowser.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>ec094c10-d38b-4ee8-83d6-d0b89a996a5a</id>
+    </Compile>
+    <Compile Include="Program.cs">
+      <id>9f9a65d4-5b76-4a69-9072-993ed53ef25c</id>
+    </Compile>
+    <Compile Include="Recording1.cs">
+      <BoundTo>d18983a3-4dc4-473b-abab-8274b7e7d001</BoundTo>
+      <DependentUpon>Recording1.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>195c6af3-4e11-48c7-bb12-4b8b08e471fa</id>
+    </Compile>
+    <Compile Include="Recording1.UserCode.cs">
+      <BoundTo>d18983a3-4dc4-473b-abab-8274b7e7d001</BoundTo>
+      <DependentUpon>Recording1.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b6f1870d-3524-4f0e-a259-ee914e764b06</id>
+    </Compile>
+    <Compile Include="Siemens.EP.Simaris.Select.TestRepository.cs">
+      <BoundTo>611eae83-9d69-4303-b547-c12a992abd32</BoundTo>
+      <DependentUpon>Siemens.EP.Simaris.Select.TestRepository.rxrep</DependentUpon>
+      <RepositoryCode>true</RepositoryCode>
+      <id>9bcab4ae-96f7-4747-8ad4-5b046b9eb127</id>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <id>e2b11c79-d734-4d0d-857e-4d58db03019a</id>
+    </None>
+    <None Include="CloseBrowser.rxrec">
+      <BoundTo>611eae83-9d69-4303-b547-c12a992abd32</BoundTo>
+      <id>a65508ea-8250-4a52-93fb-b246c386d095</id>
+      <recordtableid>7e8e05a4-ace4-4489-a86c-c12c36bc9896</recordtableid>
+    </None>
+    <None Include="OpenBrowser.rxrec">
+      <BoundTo>611eae83-9d69-4303-b547-c12a992abd32</BoundTo>
+      <id>5ec037d1-f57a-4fcc-ba1f-376986ccd166</id>
+      <recordtableid>2258bd74-9f18-4f01-8953-e191cae80665</recordtableid>
+    </None>
+    <None Include="Recording1.rxrec">
+      <BoundTo>611eae83-9d69-4303-b547-c12a992abd32</BoundTo>
+      <id>d18983a3-4dc4-473b-abab-8274b7e7d001</id>
+      <recordtableid>72ab7a6b-47cc-474c-9bb1-77720909262d</recordtableid>
+    </None>
+    <None Include="Siemens.EP.Simaris.Select.TestRepository.rximg">
+      <BoundTo>611eae83-9d69-4303-b547-c12a992abd32</BoundTo>
+      <DependentUpon>Siemens.EP.Simaris.Select.TestRepository.rxrep</DependentUpon>
+      <imageblob>true</imageblob>
+      <id>c177d52b-7eef-4870-b518-4dfdcd18505b</id>
+    </None>
+    <None Include="Siemens.EP.Simaris.Select.TestRepository.rxrep">
+      <id>611eae83-9d69-4303-b547-c12a992abd32</id>
+      <repoid>32833486-bb32-446d-b51f-ecfd754fe718</repoid>
+      <reporootid>2ac05acd-95c6-41ae-9b4e-507eea2aea98</reporootid>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Siemens.EP.Simaris.Select.Test.rxtmg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>f2e93a64-6ecc-4f47-9119-5151d073ae84</id>
+    </Content>
+    <Content Include="Siemens.EP.Simaris.Select.Test.rxtst">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>682d9b1d-1338-480b-962d-1dc0adf2bca5</id>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RanorexAutomationHelpers\Ranorex Automation Helpers.csproj">
+      <Project>{1B461E49-63AE-4CEB-8C11-CC3C69853121}</Project>
+      <Name>Ranorex Automation Helpers</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(RanorexTargetsPath)" Condition="Exists('$(RanorexTargetsPath)')" />
+</Project>

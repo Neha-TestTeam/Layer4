@@ -1,0 +1,28 @@
+﻿<Properties>
+  <Array name="active" />
+  <Array name="bookmarks" />
+  <Array name="files">
+    <Element value="ModuleLibraryRepository.rxrep" />
+    <Element value="Module Library\UI\Offer.rxrec" />
+    <Element value="Module Library\UI\Document.rxrec" />
+    <Element value="Module Library\UI\CreateProject.rxrec" />
+    <Element value="Module Library\UI\FloorPlan.rxrec" />
+    <Element value="Module Library\UI\MechanicalPlan.rxrec" />
+    <Element value="Module Library\UI\HouseFunction.rxrec" />
+    <Element value="Module Library\UI\FloorPlan.UserCode.cs" />
+    <Element value="Module Library\UI\LaunchAPP.rxrec" />
+  </Array>
+  <Properties name="projectSavedData">
+    <Properties name="customTool">
+      <runOnBuild value="False" />
+    </Properties>
+    <Array name="recentusercodeselections">
+      <Element value="Siemens.EP.Sirius.Simaris.User_Code_Library.Projectitems.Base.OfferScreen.OfferDevices(String device)" />
+      <Element value="Siemens.EP.Sirius.Simaris.User_Code_Library.Projectitems.Base.OfferScreen.OfferDevices(String device)" />
+      <Element value="Siemens.EP.Sirius.Simaris.User_Code_Library.Projectitems.Base.MechanicalPlan.NavigateToMechanicalPlan()" />
+      <Element value="Siemens.EP.Sirius.Simaris.User_Code_Library.Projectitems.Base.OfferScreen.VerifyHeading(String HeaderValue)" />
+      <Element value="Siemens.EP.Sirius.Simaris.User_code_Library.Projectitems.Base.FloorPlan.Verify_DefaultGroundFloor_RoomNumber(String RoomNum)" />
+      <Element value="Siemens.EP.Sirius.Simaris.User_code_Library.Projectitems.Base.FloorPlan.RenameFloor(String newName)" />
+    </Array>
+  </Properties>
+</Properties>

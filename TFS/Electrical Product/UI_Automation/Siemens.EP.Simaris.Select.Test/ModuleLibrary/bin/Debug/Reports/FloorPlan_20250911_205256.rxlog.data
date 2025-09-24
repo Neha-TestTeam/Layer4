@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="1.2m"
+		durationms="69596"
+		type="root"
+		rid="175dbe727c325f28"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/11/2025 8:52:59 PM"
+		timestampiso="2025-09-11T15:22:59"
+		endtime="9/11/2025 8:54:09 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="FloorPlan">
+		<detail>
+			FloorPlan
+		</detail>
+		<errormessage>
+			Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.AddRoomDropdown'. Please check that your whitelist allows Ranorex to access the process.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.007"
+			timeRelativeToTestModuleStartTime="00:03.007"
+			timeWallClock="20:53:02"
+			time="00:03.007"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_light, _str, _Room_Name2, _Room_Name1, _Default_Room, _Room_Name, _socket
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.033"
+			timeRelativeToTestModuleStartTime="00:06.033"
+			timeWallClock="20:53:05"
+			time="00:06.033"
+			level="Success"
+			category="User">
+			<message>
+				User is at Ground Floor configuration page
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.116"
+			timeRelativeToTestModuleStartTime="00:06.116"
+			timeWallClock="20:53:05"
+			time="00:06.116"
+			level="Success"
+			category="User">
+			<message>
+				7
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.116"
+			timeRelativeToTestModuleStartTime="00:06.116"
+			timeWallClock="20:53:05"
+			time="00:06.116"
+			level="Failure"
+			category="User">
+			<message>
+				Number of Default Room Does not match with House Type
+			</message>
+			<metainfo
+				loglvl="Failure">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.650"
+			timeRelativeToTestModuleStartTime="00:06.650"
+			timeWallClock="20:53:06"
+			time="00:06.650"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;AddRoombtn&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:07.153"
+			timeRelativeToTestModuleStartTime="00:07.153"
+			timeWallClock="20:53:06"
+			time="00:07.153"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;AddSingleRoomtoFloor&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.880"
+			timeRelativeToTestModuleStartTime="00:08.880"
+			timeWallClock="20:53:08"
+			time="00:08.880"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;AddRoomPopUpAddButton&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.880"
+			timeRelativeToTestModuleStartTime="00:08.880"
+			timeWallClock="20:53:08"
+			time="00:08.880"
+			level="Success"
+			category="User">
+			<message>
+				Single Room has been added
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.466"
+			timeRelativeToTestModuleStartTime="00:09.466"
+			timeWallClock="20:53:08"
+			time="00:09.466"
+			level="Success"
+			category="User"
+			errimg="images_FloorPla_57a31e57\FloorPla_57a31e57_6a4670c7_trace.jpg"
+			errthumb="images_FloorPla_57a31e57\FloorPla_57a31e57_6a4670c7_trace_thumb.jpg">
+			<message>
+				Button click &quot;AddRoombtn&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:09.505"
+			timeRelativeToTestModuleStartTime="01:09.505"
+			timeWallClock="20:54:08"
+			time="01:09.505"
+			level="Info"
+			category="User"
+			errimg="images_FloorPla_57a31e57\FloorPla_57a31e57_8d5bd7a8_trace.jpg"
+			errthumb="images_FloorPla_57a31e57\FloorPla_57a31e57_8d5bd7a8_trace_thumb.jpg">
+			<message>
+				Item 'AddRoomDropdown' was found using Robust path.
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:09.540"
+			timeRelativeToTestModuleStartTime="01:09.540"
+			timeWallClock="20:54:08"
+			time="01:09.540"
+			level="Error"
+			category="Module"
+			errimg="images_FloorPla_57a31e57\FloorPla_57a31e57_8d5bd7a8_trace.jpg"
+			errthumb="images_FloorPla_57a31e57\FloorPla_57a31e57_8d5bd7a8_trace_thumb.jpg">
+			<message>
+				Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.AddRoomDropdown'. Please check that your whitelist allows Ranorex to access the process.<br/>No element found for path '/dom[@domain='sstinteg.eu1.sws.siemens.com']//body/div[4]/div/div[2]/div[1]/div/div[2]/div[@innertext='Select options...']' at step 'element' after 678 attempts within 1m.
+			</message>
+			<metainfo
+				stacktrace="   at Ranorex.Core.Repository.RepoItemInfo.FindInternal[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)&#13;&#10;   at Ranorex.Core.Repository.RepoItemInfo.&lt;>c__DisplayClass81_0`1.&lt;Find>b__0()&#13;&#10;   at Ranorex.Core.Testing.Services.NoMaintenanceModeService.HandleElementNotFound[T](Func`1 action, RepoItemInfo entry)&#13;&#10;   at Ranorex.Core.Repository.RepoItemInfo.Find[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)&#13;&#10;   at Siemens.EP.Sirius.Common.Controls.RanorexUnknown..ctor(RepoItemInfo unknownItemInfo, Role role)&#13;&#10;   at Siemens.EP.Sirius.Simaris.Utilities.BaseControls.ClickUnknownElementControl(RepoItemInfo elementInfo, RepoItemInfo mouseActionInfo)&#13;&#10;   at Siemens.EP.Sirius.Simaris.User_code_Library.Projectitems.Base.FloorPlan.AddMultipleRoom(String roomName1, String roomName2)&#13;&#10;   at ModuleLibrary.Module_Library.UI.FloorPlan.Ranorex.Core.Testing.ITestModule.Run() in C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\FloorPlan.cs:line 182&#13;&#10;   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\FloorPlan.cs"
+				codeline="182"
+				type="repoitem"
+				path="/dom[@domain='sstinteg.eu1.sws.siemens.com']//body/div[4]/div/div[2]/div[1]/div/div[2]/div[@innertext='Select options...']"
+				itempath=".//body/div[4]/div/div[2]/div[1]/div/div[2]/div[@innertext='Select options...']"
+				fullname="Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.AddRoomDropdown"
+				id="2d0f94cde5c34e7db397931cf8b1bd63"
+				timeout="60000"
+				failedStep="element"
+				bestPathPrefix=""
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

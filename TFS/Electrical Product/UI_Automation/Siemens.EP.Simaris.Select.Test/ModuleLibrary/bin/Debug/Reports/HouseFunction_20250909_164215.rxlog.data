@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="1.1m"
+		durationms="67206"
+		type="root"
+		rid="2309a58009dac040"
+		totalerrorcount="1"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/9/2025 4:42:17 PM"
+		timestampiso="2025-09-09T11:12:17"
+		endtime="9/9/2025 4:43:25 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="HouseFunction">
+		<detail>
+			HouseFunction
+		</detail>
+		<errormessage>
+			Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.House_Function.Menu_Popup'. Please check that your whitelist allows Ranorex to access the process.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:05.958"
+			timeRelativeToTestModuleStartTime="00:05.958"
+			timeWallClock="16:42:23"
+			time="00:05.958"
+			level="Success"
+			category="User"
+			errimg="images_HouseFun_b91b4d53\HouseFun_b91b4d53_8d29fb5f_trace.jpg"
+			errthumb="images_HouseFun_b91b4d53\HouseFun_b91b4d53_8d29fb5f_trace_thumb.jpg">
+			<message>
+				Button click &quot;House_Function_Tab&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:07.113"
+			timeRelativeToTestModuleStartTime="01:07.113"
+			timeWallClock="16:43:25"
+			time="01:07.113"
+			level="Info"
+			category="User"
+			errimg="images_HouseFun_b91b4d53\HouseFun_b91b4d53_d23917df_trace.jpg"
+			errthumb="images_HouseFun_b91b4d53\HouseFun_b91b4d53_d23917df_trace_thumb.jpg">
+			<message>
+				Item 'Menu_Popup' was found using Robust path.
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:07.152"
+			timeRelativeToTestModuleStartTime="01:07.152"
+			timeWallClock="16:43:25"
+			time="01:07.152"
+			level="Error"
+			category="Module"
+			errimg="images_HouseFun_b91b4d53\HouseFun_b91b4d53_d23917df_trace.jpg"
+			errthumb="images_HouseFun_b91b4d53\HouseFun_b91b4d53_d23917df_trace_thumb.jpg">
+			<message>
+				Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.House_Function.Menu_Popup'. Please check that your whitelist allows Ranorex to access the process.<br/>No element found for path '/dom[@domain='sstinteg.eu1.sws.siemens.com']//button[@id='EMobility-menu-popup']' at step 'element' after 553 attempts within 1m.
+			</message>
+			<metainfo
+				stacktrace="   at Ranorex.Core.Repository.RepoItemInfo.FindInternal[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)&#13;&#10;   at Ranorex.Core.Repository.RepoItemInfo.&lt;>c__DisplayClass81_0`1.&lt;Find>b__0()&#13;&#10;   at Ranorex.Core.Testing.Services.NoMaintenanceModeService.HandleElementNotFound[T](Func`1 action, RepoItemInfo entry)&#13;&#10;   at Ranorex.Core.Repository.RepoItemInfo.Find[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)&#13;&#10;   at Siemens.EP.Sirius.Common.Controls.RanorexButton..ctor(RepoItemInfo buttonItemInfo, Role role, Boolean isFocus)&#13;&#10;   at Siemens.EP.Sirius.Simaris.Utilities.BaseControls.ClickButtonControl(RepoItemInfo buttonInfo, RepoItemInfo mouseActionInfo)&#13;&#10;   at Siemens.EP.Sirius.Simaris.User_Code_Library.Projectitems.Base.Housefunctions.duplicate_Housefunction(String houseFunction)&#13;&#10;   at ModuleLibrary.Module_Library.UI.HouseFunction.Ranorex.Core.Testing.ITestModule.Run() in C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\HouseFunction.cs:line 85&#13;&#10;   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\HouseFunction.cs"
+				codeline="85"
+				type="repoitem"
+				path="/dom[@domain='sstinteg.eu1.sws.siemens.com']//button[@id='EMobility-menu-popup']"
+				itempath=".//button[@id=$Varmenupopup]"
+				fullname="Siemens_EP_Sirius_SimarisRepository.ProjectSpec.House_Function.Menu_Popup"
+				id="47d6c344e05b443288b28fc3c2ff846d"
+				timeout="60000"
+				failedStep="element"
+				bestPathPrefix=""
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

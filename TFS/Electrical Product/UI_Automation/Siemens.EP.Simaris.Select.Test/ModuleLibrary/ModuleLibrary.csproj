@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectGuid>{CC292EA6-FD1D-4B7D-A85C-1FAC98D91306}</ProjectGuid>
+    <TargetFrameworkProfile />
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <OutputType>Library</OutputType>
+    <RootNamespace>ModuleLibrary</RootNamespace>
+    <AssemblyName>ModuleLibrary</AssemblyName>
+    <NoWarn>1591</NoWarn>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <RANOREX_BIN_PATH Condition=" '$(RANOREX_BIN_PATH)' == '' ">$([MSBuild]::GetRegistryValueFromView('HKEY_LOCAL_MACHINE\SOFTWARE\Ranorex\Studio', 'InstallDir', null, RegistryView.Registry64, RegistryView.Registry32))\Bin</RANOREX_BIN_PATH>
+    <RanorexTargetsPath>$(RANOREX_BIN_PATH)\Ranorex.MSBuild.Targets</RanorexTargetsPath>
+    <projectdefaultrepository>6BF23085-C38E-4094-B223-8DC531F7B291</projectdefaultrepository>
+    <NoWin32Manifest>False</NoWin32Manifest>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <Optimize>False</Optimize>
+    <CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>False</DebugSymbols>
+    <DebugType>None</DebugType>
+    <Optimize>True</Optimize>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ranorex.Bootstrapper">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core.Resolver">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Cef">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.ChromeWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Delphi">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.FirefoxWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Flex">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Java">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Mobile">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Msaa">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Office">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Qt">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.RawText">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Sap">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Uia">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WebDriver">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Win32">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WinForms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WinForms.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Wpf">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Wpf.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.EP.Sirius.Common">
+      <HintPath>..\..\Package\Siemens.EP.Sirius.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Siemens.EP.Sirius.Simaris">
+      <HintPath>..\..\Package\Siemens.EP.Sirius.Simaris.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.cs">
+      <id>6d11787a-28a6-406d-bc03-4dedde5d4d37</id>
+    </Compile>
+    <Compile Include="Module Library\UI\CreateProject.cs">
+      <BoundTo>ac6ad662-150f-4c2e-941d-6c8c08106bbb</BoundTo>
+      <DependentUpon>CreateProject.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>8b64fee1-6e37-44e3-af08-a5307351be81</id>
+    </Compile>
+    <Compile Include="Module Library\UI\CreateProject.UserCode.cs">
+      <BoundTo>ac6ad662-150f-4c2e-941d-6c8c08106bbb</BoundTo>
+      <DependentUpon>CreateProject.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>d665b729-eee0-48d4-af86-e1920868a30d</id>
+    </Compile>
+    <Compile Include="Module Library\UI\Document.cs">
+      <BoundTo>c1f4e44d-92c1-4ae2-a6d3-2a98e0fc79f0</BoundTo>
+      <DependentUpon>Document.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>f3909695-c9e5-49b7-8e75-21563eb0a93a</id>
+    </Compile>
+    <Compile Include="Module Library\UI\Document.UserCode.cs">
+      <BoundTo>c1f4e44d-92c1-4ae2-a6d3-2a98e0fc79f0</BoundTo>
+      <DependentUpon>Document.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>4d8bb898-a27c-45eb-843d-e60aa47dab50</id>
+    </Compile>
+    <Compile Include="Module Library\UI\ElectricalPlan.cs">
+      <BoundTo>6419e05f-5aba-49c0-8e94-3e501be4d6e0</BoundTo>
+      <DependentUpon>ElectricalPlan.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>9c8c742c-0ecd-4baf-938f-571f91da647d</id>
+    </Compile>
+    <Compile Include="Module Library\UI\ElectricalPlan.UserCode.cs">
+      <BoundTo>6419e05f-5aba-49c0-8e94-3e501be4d6e0</BoundTo>
+      <DependentUpon>ElectricalPlan.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>12188f7b-993d-44f5-be19-6833cfd6a601</id>
+    </Compile>
+    <Compile Include="Module Library\UI\FloorPlan.cs">
+      <BoundTo>ee7d158f-f339-4b6d-8c43-2834ecdbb352</BoundTo>
+      <DependentUpon>FloorPlan.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>c0f1c6f1-88ee-4d89-a642-11f494ec3e64</id>
+    </Compile>
+    <Compile Include="Module Library\UI\FloorPlan.UserCode.cs">
+      <BoundTo>ee7d158f-f339-4b6d-8c43-2834ecdbb352</BoundTo>
+      <DependentUpon>FloorPlan.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>2d5bba5b-1385-463e-80b4-1085c65b5809</id>
+    </Compile>
+    <Compile Include="Module Library\UI\HouseFunction.cs">
+      <BoundTo>b7e628b1-9ffd-4f18-b038-7f632bc542f6</BoundTo>
+      <DependentUpon>HouseFunction.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>caec39c2-1645-4d7d-b24f-a3c34244e774</id>
+    </Compile>
+    <Compile Include="Module Library\UI\HouseFunction.UserCode.cs">
+      <BoundTo>b7e628b1-9ffd-4f18-b038-7f632bc542f6</BoundTo>
+      <DependentUpon>HouseFunction.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>193bc1dd-fdf4-46f2-ac82-e18cedaf167e</id>
+    </Compile>
+    <Compile Include="Module Library\UI\LaunchAPP.cs">
+      <BoundTo>fc93f1ca-f226-475a-817d-809cc5f7b3da</BoundTo>
+      <DependentUpon>LaunchAPP.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>57129c6d-9231-40ba-8e2e-16e97ea081ab</id>
+    </Compile>
+    <Compile Include="Module Library\UI\LaunchAPP.UserCode.cs">
+      <BoundTo>fc93f1ca-f226-475a-817d-809cc5f7b3da</BoundTo>
+      <DependentUpon>LaunchAPP.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>db20acf6-315c-447f-a0e7-6215d7de584c</id>
+    </Compile>
+    <Compile Include="Module Library\UI\MechanicalPlan.cs">
+      <BoundTo>abf88c2a-4b8e-45ff-8ac1-e56c2f743ed2</BoundTo>
+      <DependentUpon>MechanicalPlan.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>62b41c1b-3257-412c-be14-2d0a861f2706</id>
+    </Compile>
+    <Compile Include="Module Library\UI\MechanicalPlan.UserCode.cs">
+      <BoundTo>abf88c2a-4b8e-45ff-8ac1-e56c2f743ed2</BoundTo>
+      <DependentUpon>MechanicalPlan.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>5f5195fd-e744-44a4-b5b5-fd183027cd20</id>
+    </Compile>
+    <Compile Include="Module Library\UI\Offer.cs">
+      <BoundTo>0cf94241-1f9f-4edf-80b0-a1b690ea09ca</BoundTo>
+      <DependentUpon>Offer.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>7fc1ba82-fbf0-4b75-9210-b1d2d7ab006b</id>
+    </Compile>
+    <Compile Include="Module Library\UI\Offer.UserCode.cs">
+      <BoundTo>0cf94241-1f9f-4edf-80b0-a1b690ea09ca</BoundTo>
+      <DependentUpon>Offer.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>4329dd9d-7e4d-4b8b-947d-9d6f0defc7b8</id>
+    </Compile>
+    <Compile Include="ModuleLibraryRepository.cs">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <DependentUpon>ModuleLibraryRepository.rxrep</DependentUpon>
+      <RepositoryCode>true</RepositoryCode>
+      <id>e974fb11-627b-4e59-b998-e547167cb462</id>
+    </Compile>
+    <Compile Include="Program.cs">
+      <id>44f9570f-1de2-49f4-8deb-040a2c52bf5a</id>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <id>25e22a91-402c-46a8-acf0-226806b6a8da</id>
+    </None>
+    <None Include="Module Library\UI\CreateProject.rxrec">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <id>ac6ad662-150f-4c2e-941d-6c8c08106bbb</id>
+      <recordtableid>3d5a3a06-e90e-4a60-84d1-72d8695323d3</recordtableid>
+    </None>
+    <None Include="Module Library\UI\Document.rxrec">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <id>c1f4e44d-92c1-4ae2-a6d3-2a98e0fc79f0</id>
+      <recordtableid>c581da75-19e5-46f2-b2dd-a2984eaa0a00</recordtableid>
+    </None>
+    <None Include="Module Library\UI\ElectricalPlan.rxrec">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <id>6419e05f-5aba-49c0-8e94-3e501be4d6e0</id>
+      <recordtableid>4df8f6db-f977-4255-bae3-5832e225b207</recordtableid>
+    </None>
+    <None Include="Module Library\UI\FloorPlan.rxrec">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <id>ee7d158f-f339-4b6d-8c43-2834ecdbb352</id>
+      <recordtableid>20562ff2-b15f-49c5-9b8a-da6680bf5142</recordtableid>
+    </None>
+    <None Include="Module Library\UI\HouseFunction.rxrec">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <id>b7e628b1-9ffd-4f18-b038-7f632bc542f6</id>
+      <recordtableid>eb4f735d-146f-493e-92e8-9b18f3954305</recordtableid>
+    </None>
+    <None Include="Module Library\UI\LaunchAPP.rxrec">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <id>fc93f1ca-f226-475a-817d-809cc5f7b3da</id>
+      <recordtableid>c118397d-61f1-4458-85fc-a296afee8000</recordtableid>
+    </None>
+    <None Include="Module Library\UI\MechanicalPlan.rxrec">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <id>abf88c2a-4b8e-45ff-8ac1-e56c2f743ed2</id>
+      <recordtableid>3c1767d4-61a3-407c-813b-c11fefecf540</recordtableid>
+    </None>
+    <None Include="Module Library\UI\Offer.rxrec">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <id>0cf94241-1f9f-4edf-80b0-a1b690ea09ca</id>
+      <recordtableid>25163950-2fd9-4b24-8a20-442b8c75e140</recordtableid>
+    </None>
+    <None Include="ModuleLibraryRepository.rximg">
+      <BoundTo>6BF23085-C38E-4094-B223-8DC531F7B291</BoundTo>
+      <DependentUpon>ModuleLibraryRepository.rxrep</DependentUpon>
+      <imageblob>true</imageblob>
+      <id>b392993e-1cdd-4d1d-ae8f-90b13a079a70</id>
+    </None>
+    <None Include="ModuleLibraryRepository.rxrep">
+      <id>6BF23085-C38E-4094-B223-8DC531F7B291</id>
+      <repoid>b9b39d9f-197b-44bc-8353-d202c52feee0</repoid>
+      <reporootid>59014aa2-5e23-424f-95ce-2ae9c7169e7a</reporootid>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ModuleLibrary.rxtmg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>6de341d9-6d0a-4573-9cc8-0aca96e5ba91</id>
+    </Content>
+    <Content Include="ModuleLibrary.rxtst">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>2aea0dc9-e6d7-4fa8-ad27-163a5505e06c</id>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Module Library">
+      <id>fc9811e9-e103-4ef7-8ad3-e4c765caf5f5</id>
+    </Folder>
+    <Folder Include="Module Library\UI">
+      <id>87e72646-61ab-4f6b-8c34-aab8f79ded21</id>
+    </Folder>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(RanorexTargetsPath)" Condition="Exists('$(RanorexTargetsPath)')" />
+</Project>

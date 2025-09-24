@@ -1,0 +1,20 @@
+﻿<repository
+id="97fa71ec-ac76-41c8-9b2e-2f20ef75472c"
+name="TestCasesRepository">
+	<codegen
+	classname="TestCasesRepository"
+	namespace="TestCases">
+	</codegen>
+	<rootfolder
+	capname="host"
+	id="54ddbc38-5eab-41d7-9fc6-78cb5a1b4a2d"
+	isrooted="True"
+	name="Root"
+	searchtimeout="0ms"
+	usecache="False">
+		<basepath>
+		</basepath>
+	</rootfolder>
+	<variables>
+	</variables>
+</repository>

@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="9.03s"
+		durationms="9028"
+		type="root"
+		rid="f8ed69ea4b574f"
+		totalerrorcount="0"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/15/2025 1:52:44 PM"
+		timestampiso="2025-09-15T08:22:44"
+		endtime="9/15/2025 1:52:53 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="HouseFunction">
+		<detail>
+			HouseFunction
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:05.971"
+			timeRelativeToTestModuleStartTime="00:05.971"
+			timeWallClock="13:52:50"
+			time="00:05.971"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;House_Function_Tab&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:07.909"
+			timeRelativeToTestModuleStartTime="00:07.909"
+			timeWallClock="13:52:52"
+			time="00:07.909"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;Menu_Popup&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.030"
+			timeRelativeToTestModuleStartTime="00:09.030"
+			timeWallClock="13:52:53"
+			time="00:09.030"
+			level="Success"
+			category="User">
+			<message>
+				The Housefunction is deleted
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+	</activity>
+</report>

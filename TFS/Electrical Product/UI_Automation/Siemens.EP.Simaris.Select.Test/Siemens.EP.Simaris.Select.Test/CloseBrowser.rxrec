@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="7e8e05a4-ace4-4489-a86c-c12c36bc9896"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="CloseBrowser"
+	namespace="Siemens.EP.Simaris.Select.Test">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<closeapprecorditem
+		enabled="True"
+		graceperiod="0ms"
+		method="CloseWindow"
+		optional="False"
+		searchpropertyid="33fe660d-d904-4dbf-bd6c-d059febef792">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="82805b93-9484-4c82-9377-6798d1cf7d63"
+			sourcename="RepositoryEditor">
+				<path>
+					/form[@processname='chrome']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+		</closeapprecorditem>
+	</recorditems>
+	<repository
+	id="32833486-bb32-446d-b51f-ecfd754fe718"
+	name="Siemens_EP_Simaris_Select_TestRepository"
+	relativepath="Siemens.EP.Simaris.Select.TestRepository.rxrep">
+		<codegen
+		classname="Siemens_EP_Simaris_Select_TestRepository"
+		namespace="Siemens.EP.Simaris.Select.Test">
+		</codegen>
+		<rootfolder
+		id="2ac05acd-95c6-41ae-9b4e-507eea2aea98"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		CloseBrowser.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

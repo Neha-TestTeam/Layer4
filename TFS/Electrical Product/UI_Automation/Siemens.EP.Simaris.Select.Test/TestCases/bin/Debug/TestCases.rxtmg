@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<modulegroupdoc>
+  <testsuiteentryhierarchy>
+    <flatlistofchildren>
+      <modulegroups
+      name="TestCases"
+      id="03b76ee1-2695-4d66-af00-16838de954ac"/>
+    </flatlistofchildren>
+    <childhierarchy>
+      <modulegroups
+      name="TestCases"
+      id="03b76ee1-2695-4d66-af00-16838de954ac"/>
+    </childhierarchy>
+  </testsuiteentryhierarchy>
+</modulegroupdoc>

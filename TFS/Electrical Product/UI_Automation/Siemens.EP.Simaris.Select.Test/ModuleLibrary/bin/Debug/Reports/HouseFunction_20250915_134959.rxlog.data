@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="28.09s"
+		durationms="28086"
+		type="root"
+		rid="16d41c13174161e"
+		totalerrorcount="1"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/15/2025 1:50:02 PM"
+		timestampiso="2025-09-15T08:20:02"
+		endtime="9/15/2025 1:50:30 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="HouseFunction">
+		<detail>
+			HouseFunction
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.027"
+			timeRelativeToTestModuleStartTime="00:06.027"
+			timeWallClock="13:50:08"
+			time="00:06.027"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;House_Function_Tab&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.022"
+			timeRelativeToTestModuleStartTime="00:08.022"
+			timeWallClock="13:50:10"
+			time="00:08.022"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;Menu_Popup&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:28.088"
+			timeRelativeToTestModuleStartTime="00:28.088"
+			timeWallClock="13:50:30"
+			time="00:28.088"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

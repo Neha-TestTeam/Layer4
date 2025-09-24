@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="5.97s"
+		durationms="5972"
+		type="root"
+		rid="116b4e65281cb737"
+		totalerrorcount="0"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/11/2025 9:40:32 PM"
+		timestampiso="2025-09-11T16:10:32"
+		endtime="9/11/2025 9:40:38 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="FloorPlan">
+		<detail>
+			FloorPlan
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.010"
+			timeRelativeToTestModuleStartTime="00:03.010"
+			timeWallClock="21:40:35"
+			time="00:03.010"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_light, _str, _Room_Name2, _Room_Name1, _Default_Room, _Room_Name, _socket
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:05.974"
+			timeRelativeToTestModuleStartTime="00:05.974"
+			timeWallClock="21:40:38"
+			time="00:05.974"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;RenameFloor&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:05.974"
+			timeRelativeToTestModuleStartTime="00:05.974"
+			timeWallClock="21:40:38"
+			time="00:05.974"
+			level="Success"
+			category="User">
+			<message>
+				Floor has been Renamed
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+	</activity>
+</report>

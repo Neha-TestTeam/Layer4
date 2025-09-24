@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="11.15s"
+		durationms="11147"
+		type="root"
+		rid="2cec92534fb6334f"
+		totalerrorcount="0"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/16/2025 4:28:01 PM"
+		timestampiso="2025-09-16T10:58:01"
+		endtime="9/16/2025 4:28:12 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion="">
+		<detail>
+			Ranorex Testscript
+		</detail>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.136"
+			timeRelativeToTestModuleStartTime="00:11.136"
+			timeWallClock="16:28:12"
+			time="00:11.136"
+			level="Failure"
+			category="Licensing">
+			<message>
+				The License Manager 'INBLRSH3393WSPR.ad001.siemens.net' could not be contacted. Please check your network connection and make sure the Ranorex License Manager is running.
+			</message>
+			<metainfo
+				loglvl="Failure">
+			</metainfo>
+		</item>
+	</activity>
+</report>

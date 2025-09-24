@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="72ab7a6b-47cc-474c-9bb1-77720909262d"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="Recording1"
+	namespace="Siemens.EP.Simaris.Select.Test">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+	</recorditems>
+	<repository
+	id="32833486-bb32-446d-b51f-ecfd754fe718"
+	name="Siemens_EP_Simaris_Select_TestRepository"
+	relativepath="Siemens.EP.Simaris.Select.TestRepository.rxrep">
+		<codegen
+		classname="Siemens_EP_Simaris_Select_TestRepository"
+		namespace="Siemens.EP.Simaris.Select.Test">
+		</codegen>
+		<rootfolder
+		id="2ac05acd-95c6-41ae-9b4e-507eea2aea98"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		Recording1.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

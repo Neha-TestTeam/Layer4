@@ -1,0 +1,17 @@
+﻿<Properties>
+  <Array name="active" />
+  <ActiveConfiguration value="Debug" />
+  <ActivePlatform value="x86" />
+  <Array name="bookmarks" />
+  <Array name="files" />
+  <SerializedValue name="ModuleBrowserState">
+    <ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <string>{CC292EA6-FD1D-4B7D-A85C-1FAC98D91306}</string>
+      <string>60513a05-eab7-41e7-8c10-e51c735edc2e</string>
+      <string>fc9811e9-e103-4ef7-8ad3-e4c765caf5f5</string>
+      <string>87e72646-61ab-4f6b-8c34-aab8f79ded21</string>
+    </ArrayOfString>
+  </SerializedValue>
+  <ProjectBrowserState value="[Solution Siemens.EP.Simaris.Select.Test[Solution Items[]ModuleLibrary[Module Library[UI[]]ModuleLibraryRepository.rxrep[]]Ranorex Automation Helpers[]TestCases[]]]&#xD;&#xA;Solution Siemens.EP.Simaris.Select.Test\TestCases\SIMARISselectUITest.rxtst&#xD;&#xA;Solution Siemens.EP.Simaris.Select.Test\ModuleLibrary\References" />
+  <StartupProject value="{CC292EA6-FD1D-4B7D-A85C-1FAC98D91306}" />
+</Properties>

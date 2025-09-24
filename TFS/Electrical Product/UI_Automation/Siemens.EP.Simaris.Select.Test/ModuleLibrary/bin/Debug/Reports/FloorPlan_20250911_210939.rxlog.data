@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="42.76s"
+		durationms="42756"
+		type="root"
+		rid="6b1102a1e34b950"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/11/2025 9:09:42 PM"
+		timestampiso="2025-09-11T15:39:42"
+		endtime="9/11/2025 9:10:25 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="FloorPlan">
+		<detail>
+			FloorPlan
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:02.981"
+			timeRelativeToTestModuleStartTime="00:02.981"
+			timeWallClock="21:09:45"
+			time="00:02.981"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_light, _str, _Room_Name2, _Room_Name1, _Default_Room, _Room_Name, _socket
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:05.348"
+			timeRelativeToTestModuleStartTime="00:05.348"
+			timeWallClock="21:09:48"
+			time="00:05.348"
+			level="Success"
+			category="User">
+			<message>
+				User is at Ground Floor configuration page
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:05.900"
+			timeRelativeToTestModuleStartTime="00:05.900"
+			timeWallClock="21:09:48"
+			time="00:05.900"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;AddRoombtn&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.420"
+			timeRelativeToTestModuleStartTime="00:06.420"
+			timeWallClock="21:09:49"
+			time="00:06.420"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;AddMultipleRoom&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.969"
+			timeRelativeToTestModuleStartTime="00:06.969"
+			timeWallClock="21:09:49"
+			time="00:06.969"
+			level="Info"
+			category="User">
+			<message>
+				Input value not given for &quot;AddMultipleRoom&quot;
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.680"
+			timeRelativeToTestModuleStartTime="00:08.680"
+			timeWallClock="21:09:51"
+			time="00:08.680"
+			level="Success"
+			category="User">
+			<message>
+				Button click &quot;AddRoomPopUpAddButton&quot; successfully
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.680"
+			timeRelativeToTestModuleStartTime="00:08.680"
+			timeWallClock="21:09:51"
+			time="00:08.680"
+			level="Success"
+			category="User">
+			<message>
+				Multiple Room has been added
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:42.758"
+			timeRelativeToTestModuleStartTime="00:42.758"
+			timeWallClock="21:10:25"
+			time="00:42.758"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

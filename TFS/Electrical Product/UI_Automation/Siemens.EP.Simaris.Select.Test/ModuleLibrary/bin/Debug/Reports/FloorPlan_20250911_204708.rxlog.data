@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="37.69s"
+		durationms="37685"
+		type="root"
+		rid="3da7cd4ede5ec16a"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="z0040ebx"
+		rxversion="12.1.1.0"
+		host="DINM5CG4061C00"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-US"
+		screenresolution="1920x1080"
+		timestamp="9/11/2025 8:47:11 PM"
+		timestampiso="2025-09-11T15:17:11"
+		endtime="9/11/2025 8:47:48 PM"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="FloorPlan">
+		<detail>
+			FloorPlan
+		</detail>
+		<errormessage>
+			Failed to wait for item to exist.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:03.061"
+			timeRelativeToTestModuleStartTime="00:03.061"
+			timeWallClock="20:47:14"
+			time="00:03.061"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>_light, _str, _Room_Name2, _Room_Name1, _Default_Room, _Room_Name, _socket
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:07.539"
+			timeRelativeToTestModuleStartTime="00:07.539"
+			timeWallClock="20:47:18"
+			time="00:07.539"
+			level="Success"
+			category="User">
+			<message>
+				User is at Ground Floor configuration page
+			</message>
+			<metainfo
+				loglvl="Success">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:37.605"
+			timeRelativeToTestModuleStartTime="00:37.605"
+			timeWallClock="20:47:48"
+			time="00:37.605"
+			level="Info"
+			category="User"
+			errimg="images_FloorPla_9d497c26\FloorPla_9d497c26_a6bdb184_trace.jpg"
+			errthumb="images_FloorPla_9d497c26\FloorPla_9d497c26_a6bdb184_trace_thumb.jpg">
+			<message>
+				Item 'GroundRoomNo' was found using Robust path.
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:37.631"
+			timeRelativeToTestModuleStartTime="00:37.631"
+			timeWallClock="20:47:48"
+			time="00:37.631"
+			level="Info"
+			category="User"
+			errimg="images_FloorPla_9d497c26\FloorPla_9d497c26_a6bdb184_trace.jpg"
+			errthumb="images_FloorPla_9d497c26\FloorPla_9d497c26_a6bdb184_trace_thumb.jpg">
+			<message>
+				Backtrace:    at Ranorex.Core.Repository.RepoItemInfo.FindInternal[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)<br/>   at Ranorex.Core.Repository.RepoItemInfo.&lt;&gt;c__DisplayClass81_0`1.&lt;Find&gt;b__0()<br/>   at Ranorex.Core.Testing.Services.NoMaintenanceModeService.HandleElementNotFound[T](Func`1 action, RepoItemInfo entry)<br/>   at Ranorex.Core.Repository.RepoItemInfo.Find[T](Boolean findSingle, Boolean throwException, Duration effectiveTimeoutOverride)<br/>   at Ranorex.Core.Repository.RepoItemInfo.WaitForExists(Duration waitTimeout)
+			</message>
+			<metainfo
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:37.634"
+			timeRelativeToTestModuleStartTime="00:37.634"
+			timeWallClock="20:47:48"
+			time="00:37.634"
+			level="Error"
+			category="Module"
+			errimg="images_FloorPla_9d497c26\FloorPla_9d497c26_a6bdb184_trace.jpg"
+			errthumb="images_FloorPla_9d497c26\FloorPla_9d497c26_a6bdb184_trace_thumb.jpg">
+			<message>
+				Failed to wait for item to exist.<br/>Failed to find item 'Siemens_EP_Sirius_SimarisRepository.ProjectSpec.Floor_Plan.GroundRoomNo'. Please check that your whitelist allows Ranorex to access the process.<br/>No element found for path '/dom[@domain='sstinteg.eu1.sws.siemens.com']//div[#'app']/div[2]/div[2]/div/div[3]/div[2]/div/div[1]/div/div/button[2]//span[@innertext='7']' at step 'element' after 324 attempts within 30s.
+			</message>
+			<metainfo
+				stacktrace="   at Ranorex.Core.Repository.RepoItemInfo.WaitForExists(Duration waitTimeout)
+   at Siemens.EP.Sirius.Simaris.User_code_Library.Projectitems.Base.FloorPlan.Verify_DefaultGroundFloor_RoomNumber(String RoomNum)
+   at ModuleLibrary.Module_Library.UI.FloorPlan.Ranorex.Core.Testing.ITestModule.Run() in C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\FloorPlan.cs:line 176
+   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Siemens\SGI\SIMARIS\Simaris_Project\WebApp\UI Automation\UI Automation\Layer4\TFS\Electrical Product\UI_Automation\Siemens.EP.Simaris.Select.Test\ModuleLibrary\Module Library\UI\FloorPlan.cs"
+				codeline="176"
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

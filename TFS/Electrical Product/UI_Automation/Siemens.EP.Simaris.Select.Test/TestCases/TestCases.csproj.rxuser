@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<projectusersettings>
+	<changestatecache>
+		<codegenfilechangeinfo
+		changehash="00000000-0000-0000-cdd0-fd01ec58a711"
+		fileitemid="02D47590-B16D-45A0-AB4A-F9E012910816"
+		filelength="409"
+		lastcodegentimestamp="134026382667806337">
+			<codegenfilechangeinfo
+			changehash="e0bdc198-ffff-ffff-0000-000000000000"
+			fileitemid="4bff0a47-e89c-4730-874d-4046d55143fa"
+			filelength="2442"
+			lastcodegentimestamp="134026382667806337">
+			</codegenfilechangeinfo>
+		</codegenfilechangeinfo>
+		<codegenfilechangeinfo
+		changehash="85b19355-0000-0000-cdd0-fd01ec58a711"
+		fileitemid="8c2db576-926d-4a19-ba67-53dd21d1470a"
+		filelength="948"
+		lastcodegentimestamp="134026382672012402">
+			<codegenfilechangeinfo
+			changehash="e9150e7a-ffff-ffff-0000-000000000000"
+			fileitemid="98e87019-2401-4008-bc8d-fb3e7eb40787"
+			filelength="2776"
+			lastcodegentimestamp="134026382672012402">
+			</codegenfilechangeinfo>
+			<codegenfilechangeinfo
+			changehash="1210cfd6-0000-0000-0000-000000000000"
+			fileitemid="4a5a9049-4938-49bb-81c8-6ff3db79d966"
+			filelength="1113"
+			lastcodegentimestamp="134026382672012402">
+			</codegenfilechangeinfo>
+		</codegenfilechangeinfo>
+	</changestatecache>
+</projectusersettings>
